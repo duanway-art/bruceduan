@@ -7,61 +7,73 @@
 
   var APPS = [
     {
-      id: "noor", store: "6761876263", site: "https://noor.nonoor.com", ver: "1.5.0",
+      id: "noor", store: "6761876263", site: "https://noor.nonoor.com", ver: "1.5.3",
       name: { zh: "Noor", en: "Noor" }, alt: { zh: "古兰经与礼拜", en: "Quran & Prayer" },
       pitch: { zh: "古兰经阅读、礼拜时间与朝向，安静的礼拜伴侣。", en: "Quran, prayer times, and Qibla — a calm companion for worship." },
       tags: { zh: ["古兰经", "礼拜时间", "Apple Watch", "小组件"], en: ["Quran", "Prayer times", "Apple Watch", "Widgets"] }
     },
     {
-      id: "moku", store: "6774033552", site: "https://moku.nonoor.com", ver: "1.4.0",
+      id: "moku", store: "6774033552", site: "https://moku.nonoor.com", ver: "2.0.0",
       name: { zh: "敲了么", en: "Moku" }, alt: { zh: "Moku", en: "敲了么" },
-      pitch: { zh: "口袋里的电子木鱼，轻敲一下，让心静下来。", en: "A pocket wooden fish. Tap to pause, focus, and keep a simple habit." },
+      pitch: { zh: "选 18、54 或 108 下，敲一下木鱼，点亮一颗念珠。", en: "Choose 18, 54 or 108 taps and light a bead with each tap." },
       tags: { zh: ["电子木鱼", "Apple Watch", "小组件"], en: ["Wooden fish", "Apple Watch", "Widgets"] }
     },
     {
-      id: "whenly", store: "6791524162", site: "https://whenly.nonoor.com", ver: "1.4.0",
+      id: "whenly", store: "6791524162", site: "https://whenly.nonoor.com", ver: "1.5.1",
       name: { zh: "时笺", en: "Whenly" }, alt: { zh: "Whenly", en: "时笺" },
       pitch: { zh: "写一封给未来的信，到约定那天才能拆开。", en: "Write a letter to the future. It opens on the day you choose." },
       tags: { zh: ["时间胶囊", "iCloud 同步", "小组件"], en: ["Time capsule", "iCloud sync", "Widgets"] }
     },
     {
-      id: "filmmate", store: "6794249397", site: "https://filmmate.nonoor.com", ver: "1.3.1",
+      id: "filmmate", store: "6794249397", site: "https://filmmate.nonoor.com", ver: "2.0.0",
       name: { zh: "胶片助手", en: "FilmMate" }, alt: { zh: "FilmMate", en: "胶片助手" },
-      pitch: { zh: "给胶片相机用的实时测光，光圈、快门、片速一次算清。", en: "Real-time metering for film cameras — aperture, shutter, and ISO sorted." },
+      pitch: { zh: "按机身和胶卷测光，在手表上查看曝光，随手记下每一帧。", en: "Meter for your camera and film, check exposure on Apple Watch and log each frame." },
       tags: { zh: ["测光表", "Sunny 16", "ND 补偿"], en: ["Light meter", "Sunny 16", "ND filters"] }
     },
     {
-      id: "closet", store: "6805789139", site: "https://mycloset.nonoor.com", ver: "1.3.0",
+      id: "closet", store: "6805789139", site: "https://mycloset.nonoor.com", ver: "1.5.0",
       name: { zh: "电子衣橱", en: "My Closet" }, alt: { zh: "My Closet", en: "电子衣橱" },
       pitch: { zh: "衣橱、每日穿搭和心愿单，收在同一个安静的地方。", en: "Wardrobe, daily outfits, and wishlist — in one calm place." },
       tags: { zh: ["穿搭", "心愿单", "小组件"], en: ["Outfits", "Wishlist", "Widgets"] }
     },
     {
-      id: "stash", store: "6808518038", site: "https://stash.nonoor.com", ver: "1.1.0",
+      id: "stash", store: "6808518038", site: "https://stash.nonoor.com", ver: "1.2.1",
       name: { zh: "瓶瓶罐罐", en: "Stash" }, alt: { zh: "Stash", en: "瓶瓶罐罐" },
-      pitch: { zh: "冰箱、化妆台和药箱里的保质期，临期前提醒你用掉。", en: "Expiry dates for your fridge, vanity, and medicine cabinet — with a nudge before they lapse." },
+      pitch: { zh: "拍标签识别日期，记下开封期限，在到期前收到提醒。", en: "Scan labels, record opening dates and get reminders before items expire." },
       tags: { zh: ["保质期", "开封后期限", "提醒"], en: ["Expiry dates", "After opening", "Reminders"] }
     },
     {
-      id: "giftlog", store: "6814110656", site: "https://daysake.nonoor.com", ver: "1.1.0",
+      id: "giftlog", store: "6814110656", site: "https://daysake.nonoor.com", ver: "1.1.2",
       name: { zh: "随礼记", en: "Gift Log" }, alt: { zh: "Gift Log", en: "随礼记" },
       pitch: { zh: "生日纪念日倒数提醒，礼金往来一笔笔记清楚。", en: "Count down to birthdays and anniversaries, and keep track of every gift given and received." },
       tags: { zh: ["纪念日", "农历生日", "人情往来"], en: ["Anniversaries", "Lunar birthdays", "Gift ledger"] }
     },
     {
-      id: "cangshuge", store: "6820840209", site: "https://cangshuge.nonoor.com", ver: "1.1.1", shotLangs: ["zh"],
+      id: "cangshuge", store: "6820840209", site: "https://cangshuge.nonoor.com", ver: "1.2.0", shotLangs: ["zh"],
       name: { zh: "藏书阁", en: "Cangshuge" }, alt: { zh: "古籍阅读", en: "藏书阁" },
       pitch: {
-        zh: "六十四部经史子集全部内置，纵排右起、乌丝界栏、朱点句读，生僻古字完整显示。",
-        en: "Sixty-four Chinese classics built in, typeset vertically, right to left, with vermilion punctuation."
+        zh: "六十四部古籍离线全文搜索，竖排右起，精选篇章附有今译与注释。",
+        en: "Search 64 Chinese classics offline, read vertically and explore selected passages with notes."
       },
       tags: { zh: ["古籍", "竖排", "iPad", "小组件"], en: ["Chinese classics", "Vertical type", "iPad", "Widgets"] }
+    },
+    {
+      id: "benison", store: "6824397343", site: "https://qingyan.nonoor.com", ver: "2.0.0",
+      name: { zh: "祖荫", en: "Benison" }, alt: { zh: "族谱与亲人纪念", en: "Family tree & remembrance" },
+      pitch: { zh: "用照片和故事纪念亲人，串起家族年表，记住清明和忌日。", en: "Build a family tree, remember loved ones with photos and stories, and set anniversary reminders." },
+      tags: { zh: ["族谱", "亲人纪念", "农历提醒"], en: ["Family tree", "Memories", "Lunar dates"] }
+    },
+    {
+      id: "shanhe", store: "6843917957", site: "https://shanhe.nonoor.com", ver: "1.1.0",
+      name: { zh: "一路山河", en: "Mahjong Puzzle: Scenic Journey" }, alt: { zh: "麻将消除", en: "一路山河" },
+      pitch: { zh: "交换相邻的牌，凑出吃、碰、杠。从长城出发，一路走到丝绸之路。", en: "Swap tiles to form runs, triples and quads on a journey from the Great Wall to the Silk Road." },
+      tags: { zh: ["单人益智", "五章地图", "iPad"], en: ["Solo puzzle", "Five chapters", "iPad"] }
     }
   ];
 
   var ACCENTS = {
     noor: "#2E6B4F", moku: "#A8692E", whenly: "#C9783A", filmmate: "#8A6A44",
-    closet: "#A06A80", stash: "#3E8E7E", giftlog: "#9C7A4E", cangshuge: "#B23A2E"
+    closet: "#A06A80", stash: "#3E8E7E", giftlog: "#9C7A4E", cangshuge: "#B23A2E", benison: "#843336", shanhe: "#386858"
   };
 
   var FRAMES = {
@@ -125,8 +137,8 @@
       "hero.vertical": "慢工出细活　一人一作坊",
       "fish.hint": "敲一下", "fish.merit": "功德", "fish.plus": "功德 +1",
       "stat.live": "款已上架", "stat.wip": "款即将刊行", "stat.lang": "种语言", "stat.one": "个人",
-      "works.vol": "卷一", "works.title": "作品", "works.sub": "八件作品，按开工先后排列。点截图可放大。",
-      "works.store": "App Store 下载", "works.site": "官网", "works.soon": "即将刊行",
+      "works.vol": "卷一", "works.title": "作品", "works.sub": "十款已上架的作品。点按截图可放大。",
+      "works.store": "App Store 下载", "works.site": "官网", "works.soon": "作品预览", "preview.drive": "老外考驾照", "preview.awake": "醒在1931",
       "strip.vol": "卷二", "strip.title": "一个 App 的一卷胶片", "strip.sub": "从一个念头到下一个版本，每次都这样走一遍。", "strip.hint": "胶片自动放映，悬停或按住可暂停",
       "craft.vol": "卷三", "craft.title": "作坊规制", "craft.sub": "六条给自己定的规矩。",
       "letter.vol": "卷四", "letter.title": "一封给你的信", "letter.sub": "学时笺的规矩：先封好，等你来拆。",
@@ -150,8 +162,8 @@
       "hero.vertical": "slow work · fine work",
       "fish.hint": "Tap it", "fish.merit": "merit", "fish.plus": "merit +1",
       "stat.live": "apps live", "stat.wip": "coming soon", "stat.lang": "languages", "stat.one": "person",
-      "works.vol": "Vol. I", "works.title": "The Works", "works.sub": "Eight pieces, in the order they were begun. Tap a screenshot to enlarge.",
-      "works.store": "Get on the App Store", "works.site": "Website", "works.soon": "Coming soon",
+      "works.vol": "Vol. I", "works.title": "The Works", "works.sub": "Ten published apps. Tap any screenshot to enlarge it.",
+      "works.store": "Get on the App Store", "works.site": "Website", "works.soon": "Previews", "preview.drive": "DriveChina", "preview.awake": "Awake 1931",
       "strip.vol": "Vol. II", "strip.title": "One roll of film per app", "strip.sub": "From a first idea to the next version — the same ten frames, every time.", "strip.hint": "The film plays on its own — hover or hold to pause",
       "craft.vol": "Vol. III", "craft.title": "Workshop Rules", "craft.sub": "Six rules I hold myself to.",
       "letter.vol": "Vol. IV", "letter.title": "A letter for you", "letter.sub": "Whenly's rule: sealed first, opened by you.",
@@ -209,7 +221,7 @@
         '<div class="spread__text">' +
           '<span class="spread__idx">' + NUMS[lang][i] + "</span>" +
           '<div class="spread__title"><img class="spread__icon" src="assets/icons/' + a.id + '.png" alt="" width="88" height="88" loading="lazy">' +
-            '<div><h3>' + a.name[lang] + '</h3><p class="spread__alt">' + a.alt[lang] + ' <span class="spread__ver">v' + a.ver + "</span></p></div></div>" +
+            '<div><h3>' + a.name[lang] + '</h3><p class="spread__alt">' + a.alt[lang] + (a.id === 'whenly' ? '' : ' <span class="spread__ver">v' + a.ver + '</span>') + "</p></div></div>" +
           '<p class="spread__pitch">' + a.pitch[lang] + "</p>" +
           '<ul class="tags">' + a.tags[lang].map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" +
           '<div class="spread__links">' + links + "</div>" +
