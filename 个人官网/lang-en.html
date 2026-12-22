@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" data-locale="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  
+  
+  <meta name="theme-color" content="#F3EEE3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)">
+  
+  
+  
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=1222">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+
+<title>nonoor — a one-person app workshop</title>
+<meta name="description" content="Discover independent iOS apps by nonoor, including Whenly, Moku, FilmMate, Gift Log and Noor. Browse features, screenshots and App Store links.">
+<link rel="canonical" href="https://www.nonoor.com/lang-en">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.nonoor.com/lang-zh-hans">
+<link rel="alternate" hreflang="en" href="https://www.nonoor.com/lang-en">
+<link rel="alternate" hreflang="x-default" href="https://www.nonoor.com/">
+<meta property="og:title" content="nonoor — a one-person app workshop">
+<meta property="og:description" content="Discover independent iOS apps by nonoor, including Whenly, Moku, FilmMate, Gift Log and Noor. Browse features, screenshots and App Store links.">
+<meta property="og:url" content="https://www.nonoor.com/lang-en">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.nonoor.com/assets/icons/whenly.png">
+<meta property="og:image:alt" content="nonoor">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"nonoor","url":"https://www.nonoor.com/lang-en","description":"Discover independent iOS apps by nonoor, including Whenly, Moku, FilmMate, Gift Log and Noor. Browse features, screenshots and App Store links.","inLanguage":"en","image":"https://www.nonoor.com/assets/icons/whenly.png","publisher":{"@type":"Person","name":"nonoor","url":"https://www.nonoor.com/"}}</script>
+<script src="/region.js"></script>
+<script defer src="/page.js"></script>
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="nonoor">
+      <span class="seal seal--sm">坊</span>
+      <span class="brand__name">nonoor</span>
+    </a>
+    <span class="masthead__vol" id="mastVol" aria-hidden="true"></span>
+    <nav class="nav">
+      <a href="#works" data-i18n="nav.works">Works</a>
+      <a href="#craft" data-i18n="nav.craft">Craft</a>
+      <a href="#letter" data-i18n="nav.letter">Letter</a>
+      <a href="#colophon" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="toggles">
+      <button class="toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="toggle" id="themeToggle" type="button" aria-label="Toggle dark mode"><span data-i18n="theme.night">☾</span></button>
+    </div>
+    <span class="progress" id="progress" aria-hidden="true"></span>
+  </header>
+
+  <main id="top">
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="hero__date" id="ganzhi" aria-hidden="true"></div>
+
+      <div class="hero__main">
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Independent iOS apps · nonoor workshop</p>
+        <h1 class="hero__title" data-i18n-html="hero.title">One person.<br>A handful of <em>quiet</em> apps.</h1>
+        <p class="hero__lede reveal" data-i18n="hero.lede">A letter you can&#x27;t open for years. A wooden fish in your pocket. A classic read top to bottom. A light reading for a film camera. A note of whose birthday, and whose gift. I turn the small rituals of everyday life into tools for your phone.</p>
+        <div class="hero__cta reveal">
+          <a class="btn btn--ink" href="#works" data-i18n="hero.cta">Browse the works</a>
+          <a class="btn btn--line" href="mailto:duanwei@nonoor.com" data-i18n="hero.mail">Write to me</a>
+        </div>
+      </div>
+
+      <aside class="hero__side reveal" aria-hidden="true">
+        <p class="vertical" data-i18n="hero.vertical">slow work · fine work</p>
+      </aside>
+
+      <div class="fish" id="fish">
+        <button class="fish__btn" id="fishBtn" type="button" aria-label="敲木鱼">
+          <img src="assets/icons/moku.png" alt="" width="88" height="88">
+        </button>
+        <p class="fish__hint"><span data-i18n="fish.hint">Tap it</span> · <span data-i18n="fish.merit">merit</span> <b id="fishCount">0</b></p>
+      </div>
+    </section>
+
+    <!-- ============ Stats ============ -->
+    <section class="ledger" aria-label="Numbers">
+      <div class="ledger__item"><b data-count="10">10</b><span data-i18n="stat.live">apps live</span></div>
+      <div class="ledger__item"><b data-count="27">27</b><span data-i18n="stat.lang">languages</span></div>
+      <div class="ledger__item"><b data-count="1">1</b><span data-i18n="stat.one">person</span></div>
+    </section>
+
+    <!-- ============ Works ============ -->
+    <section class="section section--works" id="works">
+      <header class="section__head reveal">
+        <p class="vol" data-i18n="works.vol">Vol. I</p>
+        <h2 data-i18n="works.title">The Works</h2>
+        <p class="section__sub" data-i18n="works.sub">Ten published apps. Tap any screenshot to enlarge it.</p>
+      </header>
+
+      <div class="spreads" id="spreads"><p><a href="https://noor.nonoor.com/">Noor</a></p><p><a href="https://moku.nonoor.com/">Moku</a></p><p><a href="https://whenly.nonoor.com/">Whenly</a></p><p><a href="https://filmmate.nonoor.com/">FilmMate</a></p><p><a href="https://mycloset.nonoor.com/">My-Closet</a></p><p><a href="https://stash.nonoor.com/">Stash</a></p><p><a href="https://daysake.nonoor.com/">Gift-Log</a></p><p><a href="https://cangshuge.nonoor.com/">Cangshuge</a></p><p><a href="https://qingyan.nonoor.com/">Benison</a></p><p><a href="https://shanhe.nonoor.com/">Mahjong-Puzzle</a></p></div>
+      <aside class="section__head" style="margin-block:3rem">
+        <p class="vol" data-i18n="works.soon">Previews</p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap">
+          <a class="btn btn--line" href="https://drivechina.nonoor.com/" data-i18n="preview.drive">DriveChina</a>
+          <a class="btn btn--line" href="https://awake1931.nonoor.com/" data-i18n="preview.awake">Awake 1931</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ Film strip: how an app is made ============ -->
+    <section class="section section--strip" aria-labelledby="stripTitle">
+      <header class="section__head reveal">
+        <p class="vol" data-i18n="strip.vol">Vol. II</p>
+        <h2 id="stripTitle" data-i18n="strip.title">One roll of film per app</h2>
+        <p class="section__sub" data-i18n="strip.sub">From a first idea to the next version — the same ten frames, every time.</p>
+      </header>
+      <div class="strip" id="strip" tabindex="0"></div>
+    </section>
+
+    <!-- ============ Craft ============ -->
+    <section class="section" id="craft">
+      <header class="section__head reveal">
+        <p class="vol" data-i18n="craft.vol">Vol. III</p>
+        <h2 data-i18n="craft.title">Workshop Rules</h2>
+        <p class="section__sub" data-i18n="craft.sub">Six rules I hold myself to.</p>
+      </header>
+      <ol class="rules" id="rules"></ol>
+    </section>
+
+    <!-- ============ Letter ============ -->
+    <section class="section section--letter" id="letter">
+      <header class="section__head reveal">
+        <p class="vol" data-i18n="letter.vol">Vol. IV</p>
+        <h2 data-i18n="letter.title">A letter for you</h2>
+        <p class="section__sub" data-i18n="letter.sub">Whenly&#x27;s rule: sealed first, opened by you.</p>
+      </header>
+
+      <div class="envelope" id="envelope">
+        <button class="envelope__closed" id="envelopeBtn" type="button">
+          <span class="envelope__flap" aria-hidden="true"></span>
+          <span class="envelope__to" data-i18n="letter.to">To · whoever reads this far</span>
+          <span class="wax" aria-hidden="true">缄</span>
+          <span class="envelope__hint" data-i18n="letter.open">Break the seal</span>
+        </button>
+        <article class="letter" id="letterBody" hidden>
+          <p data-i18n="letter.p0">Hello,</p>
+          <p data-i18n="letter.p1">Thank you for reading all the way down here.</p>
+          <p data-i18n="letter.p2">The apps I make are small: a letter that takes years to open, a wooden fish that knocks when tapped, an old book you read top to bottom. They won&#x27;t change the world. I only hope one of them turns out useful in some quiet moment of yours.</p>
+          <p data-i18n="letter.p3">If you&#x27;ve used any of them — love or complaints, both welcome — write to me. I read every one.</p>
+          <p class="letter__sign"><span data-i18n="letter.sign">nonoor workshop · Autumn 2026</span><span class="seal seal--sm">坊</span></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Colophon ============ -->
+  <footer class="colophon" id="colophon">
+    <div class="colophon__box">
+      <p class="colophon__title" data-i18n="colo.title">COLOPHON</p>
+      <dl>
+        <div><dt data-i18n="colo.studio">Studio</dt><dd>nonoor</dd></div>
+        <div><dt data-i18n="colo.stack">Stack</dt><dd>SwiftUI</dd></div>
+        <div><dt data-i18n="colo.tools">Tools</dt><dd>Xcode · Cursor · Stitch</dd></div>
+        <div><dt data-i18n="colo.mail">Mail</dt><dd><a href="mailto:duanwei@nonoor.com">duanwei@nonoor.com</a></dd></div>
+      </dl>
+      <p class="colophon__note" data-i18n="colo.note">Set in Song and old-style serifs, bound with patience.</p>
+      <p class="colophon__copy">© <span id="year">2026</span> nonoor.com</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous">‹</button>
+    <img class="lightbox__img" alt="">
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next">›</button>
+    <p class="lightbox__count" aria-live="polite"></p>
+  </div>
+
+  <script src="main.js?v=1222"></script>
+</body>
+</html>

@@ -192,6 +192,7 @@
   var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
   var lang = (function () {
+    if (root.dataset.locale) return root.dataset.locale;
     var saved = localStorage.getItem("lang");
     if (saved === "zh" || saved === "en") return saved;
     return /^zh/i.test(navigator.language || "") ? "zh" : "en";
@@ -205,7 +206,7 @@
     APPS.forEach(function (a, i) {
       var shotLang = (a.shotLangs || ["zh", "en"]).indexOf(lang) >= 0 ? lang : (a.shotLangs || ["zh"])[0];
       var links = a.store
-        ? '<a class="btn btn--ink" href="https://apps.apple.com/app/id' + a.store + '" target="_blank" rel="noopener">' + t["works.store"] + "</a>"
+        ? '<a class="btn btn--ink" href="https://apps.apple.com/' + window.nonoorRegion + '/app/id' + a.store + '" target="_blank" rel="noopener">' + t["works.store"] + "</a>"
         : '<span class="spread__soon">' + t["works.soon"] + "</span>";
       if (a.site) links += '<a class="btn btn--line" href="' + a.site + '" target="_blank" rel="noopener">' + t["works.site"] + "</a>";
 
